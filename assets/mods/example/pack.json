@@ -1,0 +1,4 @@
+{
+  "rows": ["rows.json", "text/en.json", "text/ru.json"],
+  "models": ["k700a_part_beacons_blue", "k700a_part_beacons_blue_lod1"]
+}

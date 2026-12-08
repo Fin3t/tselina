@@ -1,0 +1,8 @@
+{
+  "places": [
+    {"id": "old_mill", "name": "place.old_mill", "kind": "mill", "at": [-300, -800], "radius": 60}
+  ],
+  "parts": [
+    {"id": "k700a_beacons_blue", "name": "part.k700a_beacons_blue", "desc": "part.k700a_beacons_blue.desc", "machine": "k700a", "model": "k700a_part_beacons_blue", "node": "front", "slot": "beacons", "price": 6500, "spin": ["beacon_l", "beacon_r"]}
+  ]
+}
